@@ -1,7 +1,7 @@
 #### **Elementos:**
 ***
 ```
-    _use: ID usuário dono do estabelecimento
+    _user: ID usuário dono do estabelecimento
 
     name: Nome do estabelecimento
 
