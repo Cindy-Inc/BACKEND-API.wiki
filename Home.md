@@ -6,7 +6,7 @@
 
 1. [EstabelecimentoDAO](https://github.com/Cindy-Inc/BACKEND-API/wiki/estabelecimentoDAO)
 2. [CommonUserDAO](https://github.com/Cindy-Inc/BACKEND-API/wiki/estabelecimentoDAO)
-3. [CompanyUserDAO](https://github.com/Cindy-Inc/BACKEND-API/wiki/estabelecimentoDAO)
+3. [CompanyUserDAO](https://github.com/Cindy-Inc/BACKEND-API/wiki/CompanyUserDAO)
 
 ***
 **RESTfull API:**
