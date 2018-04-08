@@ -2,6 +2,6 @@
 
 Data:
 
-1. [estabelecimento](https://github.com/Cindy-Inc/BACKEND-API/wiki/estabelecimentoDAO)
+1. [EstabelecimentoDAO](https://github.com/Cindy-Inc/BACKEND-API/wiki/estabelecimentoDAO)
 
 RESTfull API:
