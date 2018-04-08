@@ -8,3 +8,5 @@
 
 ***
 **RESTfull API:**
+
+1. [/estabelecimento](https://github.com/Cindy-Inc/BACKEND-API/wiki/estabelecimentoDAO)
