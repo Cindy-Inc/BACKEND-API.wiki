@@ -11,7 +11,7 @@
 
     address: Endereço
 
-    complement: Complemento do endereço 
+    complement: Complemento do endereço (Opcional)
 
     zip: CEP do estabelecimento
 
