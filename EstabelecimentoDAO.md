@@ -11,6 +11,8 @@
 
     address: Endereço
 
+    complement: Complemento do endereço 
+
     zip: CEP do estabelecimento
 
     state: Estado
@@ -18,6 +20,8 @@
     city: Cidade
 
     phone: Telefone do estabelecimento
+
+    cnpj: CNPJ do estabelecimento 
 
 ```
 #### **JSON:**
@@ -41,6 +45,10 @@
         "type": "String",
         "required": true
     },
+    "complement": {
+        "type": "String",
+        "required": false
+    },
     "zip": {
         "type": "String",
         "required": true
@@ -57,6 +65,10 @@
         "type": "String",
         "required": true,
         "minlength": 8
+    },
+    "cnpj": {
+        "type": "String",
+        "required": true
     }
 }
 ```
