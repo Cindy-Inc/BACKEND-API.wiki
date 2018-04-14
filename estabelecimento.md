@@ -1,8 +1,6 @@
 [Home](https://github.com/Cindy-Inc/BACKEND-API/wiki)
 
-**Salvar novo [Estabelecimento](https://github.com/Cindy-Inc/BACKEND-API/wiki/EstabelecimentoDAO)**
-
-> URI:
+#### Salvar novo Estabelecimento
 ```
 /api/estabelecimento
 ```
