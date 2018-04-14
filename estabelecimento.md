@@ -16,46 +16,25 @@ Params:
 
 Nome | Descrição
 ------------ | -------------
-input<br>`object` | Objeto que inclui o `text`.
-context<br>`object` | Objeto com informações do contexto para o Conversation. Para manter uma conversa inclua o `context` da resposta anterior.
-
-_Input Object_
-
-Nome | Descrição
------------- | -------------
-text<br>`string` | String com o input do usuário, limite máximo 2048 caracteres.
+_user<br>`ObjectID`<br>`required` | ID usuário dono do estabelecimento.
+nome<br>`string`<br>`required` | String com nome do estabelecimento.
+type<br>`string`<br>`required` | String com tipo de estabelecimento.
+address<br>`string`<br>`required` | String com endereço.
+complement<br>`string` | String com complemento do endereço.
+zip<br>`string`<br>`required` | String com CEP do estabelecimento.
+state<br>`string`<br>`required` | String com a sigla do estado.
+city<br>`string`<br>`required` | String com a cidade.
+phone<br>`string`<br>`required` | String com telefone do estabelecimento.
+cnpj<br>`string`<br>`required` | String com CNPJ do estabelecimento.
 
 Exemplo de Resposta:
+
+_status 200 OK_
+
 ```json
 {
-  "intents" : [ {
-    "intent" : "hello",
-    "confidence" : 0.8742280006408691
-  } ],
-  "entities" : [ ],
-  "input" : {
-    "text" : "Hello"
-  },
-  "output" : {
-    "text" : [ "Hi! What can I do for you?" ],
-    "nodes_visited" : [ "node_2_1501875253968" ],
-    "log_messages" : [ ]
-  },
-  "context" : {
-    "conversation_id" : "59aebcf9-3df2-4f85-8632-cf8e4c760260",
-    "system" : {
-      "dialog_stack" : [ {
-        "dialog_node" : "root"
-      } ],
-      "dialog_turn_counter" : 1,
-      "dialog_request_counter" : 1,
-      "_node_output_map" : {
-        "node_2_1501875253968" : [ 0 ]
-      },
-      "branch_exited" : true,
-      "branch_exited_reason" : "completed"
-    }
-  }
+ "_id": "64873e3dd3ojiomdew321",
+ "nome": "Cindy Inc."
 }
 ```
 
