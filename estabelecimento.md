@@ -2,17 +2,17 @@
 
 **Salvar novo [Estabelecimento](https://github.com/Cindy-Inc/BACKEND-API/wiki/EstabelecimentoDAO)**
 
-URI:
+> URI:
 ```
 /api/estabelecimento
 ```
 
-HTTP Method:
+> HTTP Method:
 ```
 POST
 ```
 
-Params:
+> Params:
 
 Nome | Descrição
 ------------ | -------------
