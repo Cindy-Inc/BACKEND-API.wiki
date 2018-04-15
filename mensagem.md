@@ -26,6 +26,8 @@ Nome | Descrição
 text<br>`string` | String com o input do usuário, limite máximo 2048 caracteres.
 
 Exemplo de Resposta:
+
+_status 200 OK_
 ```json
 {
   "intents" : [ {
