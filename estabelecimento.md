@@ -26,7 +26,7 @@ city<br>`string`<br>`required` | String com a cidade.
 phone<br>`string`<br>`required` | String com telefone do estabelecimento.
 cnpj<br>`string`<br>`required` | String com CNPJ do estabelecimento.
 
-Exemplo de Resposta:
+>Exemplo de Resposta:
 
 _status 200 OK_
 
