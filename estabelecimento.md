@@ -16,7 +16,7 @@ POST
 Nome | Descrição
 ------------ | -------------
 _user<br>`ObjectID`<br>`required` | ID usuário dono do estabelecimento.
-nome<br>`string`<br>`required` | String com nome do estabelecimento.
+name<br>`string`<br>`required` | String com nome do estabelecimento.
 type<br>`string`<br>`required` | String com tipo de estabelecimento.
 address<br>`string`<br>`required` | String com endereço.
 number<br>`string`<br>`required` | String com numero da rua/avenida.
@@ -34,7 +34,7 @@ _status 200 OK_
 ```json
 {
  "_id": "64873e3dd3ojiomdew321",
- "nome": "Cindy Inc."
+ "name": "Cindy Inc."
 }
 ```
 
