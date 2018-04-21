@@ -19,6 +19,7 @@ _user<br>`ObjectID`<br>`required` | ID usuário dono do estabelecimento.
 nome<br>`string`<br>`required` | String com nome do estabelecimento.
 type<br>`string`<br>`required` | String com tipo de estabelecimento.
 address<br>`string`<br>`required` | String com endereço.
+number<br>`string`<br>`required` | String com numero da rua/avenida.
 complement<br>`string` | String com complemento do endereço.
 zip<br>`string`<br>`required` | String com CEP do estabelecimento.
 state<br>`string`<br>`required` | String com a sigla do estado.
