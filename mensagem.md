@@ -9,7 +9,7 @@
 
 >HTTP Method:
 ```
->POST
+POST
 ```
 
 >Params:
